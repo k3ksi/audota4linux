@@ -1,0 +1,2097 @@
+[
+ {
+  "id": 1100,
+  "enum": "FX_INDEX_TREBLE_BOOST",
+  "group": "G_OD",
+  "name": "Treble Boost",
+  "param_num": 1,
+  "params": [
+   {
+    "label": "G_OD_VOLUME",
+    "name": "Volume",
+    "default": 9.5,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Treble Boost"
+ },
+ {
+  "id": 1101,
+  "enum": "FX_INDEX_RC_DRIVE",
+  "group": "G_OD",
+  "name": "RC Drive",
+  "param_num": 4,
+  "params": [
+   {
+    "label": "G_OD_BASS",
+    "name": "Bass",
+    "default": 3.5,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_TREBLE",
+    "name": "Treble",
+    "default": 5.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_GAIN",
+    "name": "Gain",
+    "default": 4.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_VOLUME",
+    "name": "Volume",
+    "default": 7.8,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "RC"
+ },
+ {
+  "id": 1102,
+  "enum": "FX_INDEX_AC_DRIVE",
+  "group": "G_OD",
+  "name": "SunSet",
+  "param_num": 4,
+  "params": [
+   {
+    "label": "G_OD_BASS",
+    "name": "Bass",
+    "default": 5.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_TREBLE",
+    "name": "Treble",
+    "default": 5.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_GAIN",
+    "name": "Gain",
+    "default": 4.5,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_VOLUME",
+    "name": "Volume",
+    "default": 7.8,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Strymon sunset"
+ },
+ {
+  "id": 1103,
+  "enum": "FX_INDEX_GREEN_DRIVE",
+  "group": "G_OD",
+  "name": "Green Drive",
+  "param_num": 3,
+  "params": [
+   {
+    "label": "G_OD_DRIVE",
+    "name": "Drive",
+    "default": 2.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_TONE",
+    "name": "Tone",
+    "default": 8.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_LEVEL",
+    "name": "Level",
+    "default": 8.9,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "808"
+ },
+ {
+  "id": 1104,
+  "enum": "FX_INDEX_DRIVE_ONE",
+  "group": "G_OD",
+  "name": "Drive One",
+  "param_num": 3,
+  "params": [
+   {
+    "label": "G_OD_DRIVE",
+    "name": "Drive",
+    "default": 3.5,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_TONE",
+    "name": "Tone",
+    "default": 8.5,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_LEVEL",
+    "name": "Level",
+    "default": 9.3,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "OD1"
+ },
+ {
+  "id": 1105,
+  "enum": "FX_INDEX_BB_DRIVE",
+  "group": "G_OD",
+  "name": "Mollor Drive",
+  "param_num": 4,
+  "params": [
+   {
+    "label": "G_OD_GAIN",
+    "name": "Gain",
+    "default": 4.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_BASS",
+    "name": "Bass",
+    "default": 5.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_TREBLE",
+    "name": "Treble",
+    "default": 5.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_VOLUME",
+    "name": "Volume",
+    "default": 9.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "T Rex Moller Drive"
+ },
+ {
+  "id": 1106,
+  "enum": "FX_INDEX_CLONE_DRIVE",
+  "group": "G_OD",
+  "name": "Clone Drive",
+  "param_num": 3,
+  "params": [
+   {
+    "label": "G_OD_GAIN",
+    "name": "Gain",
+    "default": 6.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_TREBLE",
+    "name": "Treble",
+    "default": 8.5,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_LEVEL",
+    "name": "Level",
+    "default": 7.8,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Klon"
+ },
+ {
+  "id": 1107,
+  "enum": "FX_INDEX_TUBE_DRIVE",
+  "group": "G_OD",
+  "name": "Tube Drive",
+  "param_num": 4,
+  "params": [
+   {
+    "label": "G_OD_DRIVE",
+    "name": "Drive",
+    "default": 5.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_LOW",
+    "name": "Low",
+    "default": 5.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_HIGH",
+    "name": "High",
+    "default": 5.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_VOLUME",
+    "name": "Volume",
+    "default": 8.7,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Tube Drive"
+ },
+ {
+  "id": 1108,
+  "enum": "FX_INDEX_PI_FUZZ",
+  "group": "G_OD",
+  "name": "PI Fuzz",
+  "param_num": 3,
+  "params": [
+   {
+    "label": "G_OD_DRIVE",
+    "name": "Drive",
+    "default": 3.9,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_TONE",
+    "name": "Tone",
+    "default": 8.8,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_GAIN",
+    "name": "Gain",
+    "default": 9.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Big pi"
+ },
+ {
+  "id": 1109,
+  "enum": "FX_INDEX_FACE_FUZZ",
+  "group": "G_OD",
+  "name": "Face Fuze",
+  "param_num": 2,
+  "params": [
+   {
+    "label": "G_OD_GAIN",
+    "name": "Gain",
+    "default": 3.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_VOLUME",
+    "name": "Volume",
+    "default": 7.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Fuzz Face"
+ },
+ {
+  "id": 1110,
+  "enum": "FX_INDEX_MOUSE_DIST",
+  "group": "G_OD",
+  "name": "Mouse Dist",
+  "param_num": 3,
+  "params": [
+   {
+    "label": "G_OD_DRIVE",
+    "name": "Drive",
+    "default": 3.2,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_TONE",
+    "name": "Tone",
+    "default": 9.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_VOLUME",
+    "name": "Volume",
+    "default": 9.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Rat"
+ },
+ {
+  "id": 1111,
+  "enum": "FX_INDEX_DIST_ONE",
+  "group": "G_OD",
+  "name": "Dist One",
+  "param_num": 3,
+  "params": [
+   {
+    "label": "G_OD_DRIVE",
+    "name": "Drive",
+    "default": 3.6,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_TONE",
+    "name": "Tone",
+    "default": 6.7,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_VOLUME",
+    "name": "Volume",
+    "default": 9.5,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "DS1"
+ },
+ {
+  "id": 1112,
+  "enum": "FX_INDEX_FULL_DRIVE",
+  "group": "G_OD",
+  "name": "Full Drive",
+  "param_num": 3,
+  "params": [
+   {
+    "label": "G_OD_DRIVE",
+    "name": "Drive",
+    "default": 3.8,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_TONE",
+    "name": "Tone",
+    "default": 10.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_VOLUME",
+    "name": "Volume",
+    "default": 8.7,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "OCD"
+ },
+ {
+  "id": 1113,
+  "enum": "FX_INDEX_LEGACY_DRIVE",
+  "group": "G_OD",
+  "name": "Legacy Drive",
+  "param_num": 6,
+  "params": [
+   {
+    "label": "G_OD_DRIVE",
+    "name": "Drive",
+    "default": 4.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_BASS",
+    "name": "Bass",
+    "default": 3.5,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_MID",
+    "name": "Middle",
+    "default": 5.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_TREBLE",
+    "name": "Treble",
+    "default": 5.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_PRESENCE",
+    "name": "Presence",
+    "default": 5.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_VOLUME",
+    "name": "Volume",
+    "default": 9.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Carvin\u00ae VLD1 Legacy Drive"
+ },
+ {
+  "id": 1114,
+  "enum": "FX_INDEX_HM_TWO",
+  "group": "G_OD",
+  "name": "HM Two",
+  "param_num": 4,
+  "params": [
+   {
+    "label": "G_OD_DISTORTION",
+    "name": "Distortion",
+    "default": 4.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_LOW",
+    "name": "Low",
+    "default": 5.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_HIGH",
+    "name": "High",
+    "default": 5.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_VOLUME",
+    "name": "Volume",
+    "default": 9.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "BOSS HM-2"
+ },
+ {
+  "id": 1115,
+  "enum": "FX_INDEX_INDUSTRIAL_FUZZ",
+  "group": "G_OD",
+  "name": "Industrial Fuze",
+  "param_num": 3,
+  "params": [
+   {
+    "label": "G_OD_DRIVE",
+    "name": "Drive",
+    "default": 9.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_GATE",
+    "name": "Gate",
+    "default": 1.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_VOLUME",
+    "name": "Volume",
+    "default": 9.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Fuzz Factory"
+ },
+ {
+  "id": 1116,
+  "enum": "FX_INDEX_AMPEG_SCRAMBLER",
+  "group": "G_OD",
+  "name": "Ampog Scrambler",
+  "param_num": 4,
+  "params": [
+   {
+    "label": "G_OD_DRIVE",
+    "name": "Drive",
+    "default": 4.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_BLEND",
+    "name": "Blend",
+    "default": 5.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_TREBLE",
+    "name": "Treble",
+    "default": 5.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_VOLUME",
+    "name": "Volume",
+    "default": 9.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "BOSS HM-2"
+ },
+ {
+  "id": 1117,
+  "enum": "FX_INDEX_OD250",
+  "group": "G_OD",
+  "name": "OD250",
+  "param_num": 2,
+  "params": [
+   {
+    "label": "G_OD_GAIN",
+    "name": "Gain",
+    "default": 3.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_VOLUME",
+    "name": "Volume",
+    "default": 9.3,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "DOD Overdrive/Preamp 250"
+ },
+ {
+  "id": 1118,
+  "enum": "FX_INDEX_ZONE",
+  "group": "G_OD",
+  "name": "Zone",
+  "param_num": 6,
+  "params": [
+   {
+    "label": "G_OD_DISTORTION",
+    "name": "Distortion",
+    "default": 4.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_LEVEL",
+    "name": "Level",
+    "default": 9.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "BOSS Metal Zone"
+ },
+ {
+  "id": 1119,
+  "enum": "FX_INDEX_CLASSIC_DIST",
+  "group": "G_OD",
+  "name": "Classic Dist",
+  "param_num": 3,
+  "params": [
+   {
+    "label": "G_OD_DISTORTION",
+    "name": "Distortion",
+    "default": 5.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_FILTER",
+    "name": "Filter",
+    "default": 8.6,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_VOLUME",
+    "name": "Volume",
+    "default": 9.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "ProCo RAT"
+ },
+ {
+  "id": 1120,
+  "enum": "FX_INDEX_MUFF_FUZZ",
+  "group": "G_OD",
+  "name": "Muff Fuze",
+  "param_num": 3,
+  "params": [
+   {
+    "label": "G_OD_SUSTAIN",
+    "name": "Sustain",
+    "default": 8.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_TONE",
+    "name": "Tone",
+    "default": 9.6,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_VOLUME",
+    "name": "Volume",
+    "default": 9.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Electro-Harmonix Big Muff Pi"
+ },
+ {
+  "id": 1121,
+  "enum": "FX_INDEX_PLUS_DIST",
+  "group": "G_OD",
+  "name": "Plus Dist",
+  "param_num": 2,
+  "params": [
+   {
+    "label": "G_OD_DISTORTION",
+    "name": "Distortion",
+    "default": 5.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_OD_OUTPUT",
+    "name": "Output",
+    "default": 9.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "MXR\u2122 Distortion Plus"
+ },
+ {
+  "id": 1200,
+  "enum": "FX_INDEX_DYNA_COMP",
+  "group": "G_COMP",
+  "name": "Dyna Comp",
+  "param_num": 2,
+  "params": [
+   {
+    "label": "G_COMP_SENSITIVE",
+    "name": "Sensitive",
+    "default": 9.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "MXR Dyna comp"
+ },
+ {
+  "id": 1201,
+  "enum": "FX_INDEX_CS_COMP",
+  "group": "G_COMP",
+  "name": "CS Comp",
+  "param_num": 4,
+  "params": [
+   {
+    "label": "G_COMP_ATTACK",
+    "name": "Attack",
+    "default": 9.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_COMP_SUSTAIN",
+    "name": "Sustain",
+    "default": 3.9,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_COMP_TONE",
+    "name": "Tone",
+    "default": 9.7,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "BOSS CS"
+ },
+ {
+  "id": 1202,
+  "enum": "FX_INDEX_SP_COMP",
+  "group": "G_COMP",
+  "name": "SP Comp",
+  "param_num": 2,
+  "params": [
+   {
+    "label": "G_COMP_COMP",
+    "name": "Comp",
+    "default": 9.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "SP Comp"
+ },
+ {
+  "id": 1203,
+  "enum": "FX_INDEX_CALI_COMP",
+  "group": "G_COMP",
+  "name": "Cali Comp",
+  "param_num": 6,
+  "params": [
+   {
+    "label": "G_COMP_DRY",
+    "name": "Dry",
+    "default": 3.3,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_COMP_ATT_REL",
+    "name": "ATT/Rel",
+    "default": 9.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_COMP_HPF",
+    "name": "HPF",
+    "default": 2.9,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Cali76"
+ },
+ {
+  "id": 1300,
+  "enum": "FX_INDEX_Q_FILTER",
+  "group": "G_FILTER",
+  "name": "Q Filter",
+  "param_num": 6,
+  "params": [
+   {
+    "label": "G_FILTER_RESPONSE",
+    "name": "Response",
+    "default": 2.6,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_FILTER_RANGE",
+    "name": "Range",
+    "default": 7.6,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_FILTER_PEAK",
+    "name": "Peak",
+    "default": 7.4,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_FILTER_GAIN",
+    "name": "Gain",
+    "default": 5.4,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_FILTER_BOOST",
+    "name": "Boost",
+    "default": 8.5,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Q-tron"
+ },
+ {
+  "id": 1301,
+  "enum": "FX_INDEX_DYNA_WAH",
+  "group": "G_FILTER",
+  "name": "Dyna Wah",
+  "param_num": 4,
+  "params": [
+   {
+    "label": "G_FILTER_DEPTH",
+    "name": "Depth",
+    "default": 7.6,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_FILTER_SENS",
+    "name": "Sensitive",
+    "default": 2.5,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Dynamic wah"
+ },
+ {
+  "id": 1302,
+  "enum": "FX_INDEX_VX_WAH",
+  "group": "G_FILTER",
+  "name": "VX Wah",
+  "param_num": 3,
+  "params": [
+   {
+    "label": "G_FILTER_POSITION",
+    "name": "Position",
+    "default": 0.5,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_FILTER_MIX",
+    "name": "Mix",
+    "default": 8.5,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Vox 846"
+ },
+ {
+  "id": 1303,
+  "enum": "FX_INDEX_CRY_WAH",
+  "group": "G_FILTER",
+  "name": "Cry Wah",
+  "param_num": 5,
+  "params": [
+   {
+    "label": "G_FILTER_POSITION",
+    "name": "Position",
+    "default": 0.5,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_FILTER_MIX",
+    "name": "Mix",
+    "default": 9.4,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Dunlop cry baby"
+ },
+ {
+  "id": 1304,
+  "enum": "FX_INDEX_FASEL_WAH",
+  "group": "G_FILTER",
+  "name": "Fasel Wah",
+  "param_num": 5,
+  "params": [
+   {
+    "label": "G_FILTER_POSITION",
+    "name": "Position",
+    "default": 0.5,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_FILTER_MIX",
+    "name": "Mix",
+    "default": 9.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Dunlop cry baby fasel model 310"
+ },
+ {
+  "id": 1400,
+  "enum": "FX_INDEX_EFFECT_NOISE_SUPPRESSER",
+  "group": "G_NOISE_GATE",
+  "name": "Noise Suppresser",
+  "param_num": 4,
+  "params": [
+   {
+    "label": "G_NG_NOISE_FILTER",
+    "name": "Noise Filter",
+    "default": 1.3,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_NG_GATE",
+    "name": "Gate",
+    "default": 3.6,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Noise Suppresser"
+ },
+ {
+  "id": 1500,
+  "enum": "FX_INDEX_EFFECT_AMP_CAB",
+  "group": "G_AMP_CAB",
+  "name": "Amp+Cab",
+  "param_num": 15,
+  "params": [],
+  "reference": "\u9006\u5411\u5efa\u6a21\u6a21\u578b"
+ },
+ {
+  "id": 1501,
+  "enum": "FX_INDEX_EFFECT_AMP",
+  "group": "G_AMP_CAB",
+  "name": "Amp",
+  "param_num": 6,
+  "params": [],
+  "reference": "IR"
+ },
+ {
+  "id": 1502,
+  "enum": "FX_INDEX_EFFECT_CAB",
+  "group": "G_AMP_CAB",
+  "name": "Cab",
+  "param_num": 7,
+  "params": [],
+  "reference": ""
+ },
+ {
+  "id": 1600,
+  "enum": "FX_INDEX_3BAND_EQ",
+  "group": "G_EQ",
+  "name": "3-Band EQ",
+  "param_num": 4,
+  "params": [],
+  "reference": ""
+ },
+ {
+  "id": 1601,
+  "enum": "FX_INDEX_5BAND_EQ",
+  "group": "G_EQ",
+  "name": "Cali 5-Band EQ",
+  "param_num": 6,
+  "params": [],
+  "reference": "Mark iv Graphic EQ"
+ },
+ {
+  "id": 1602,
+  "enum": "FX_INDEX_7BAND_EQ",
+  "group": "G_EQ",
+  "name": "7 Band EQ",
+  "param_num": 8,
+  "params": [],
+  "reference": "Boss GEB7"
+ },
+ {
+  "id": 1700,
+  "enum": "FX_INDEX_ONE17_FLANGER",
+  "group": "G_FX",
+  "name": "One17 Flanger",
+  "param_num": 6,
+  "params": [
+   {
+    "label": "G_FX_WIDTH",
+    "name": "Width",
+    "default": 8.1,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_FX_SPEED",
+    "name": "Speed",
+    "default": 2.2,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_FX_REGEN",
+    "name": "Regen",
+    "default": 6.7,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "MXR\u00ae 117 Flanger"
+ },
+ {
+  "id": 1701,
+  "enum": "FX_INDEX_EM_CHORD_FLANGER",
+  "group": "G_FX",
+  "name": "EM Chord Flanger",
+  "param_num": 6,
+  "params": [
+   {
+    "label": "G_FX_COLOR",
+    "name": "Color",
+    "default": 8.2,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_FX_RANGE",
+    "name": "Range",
+    "default": 9.3,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_FX_RATE",
+    "name": "Rate",
+    "default": 2.1,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Electro-Harmonix\u00ae Deluxe EM--Flanger"
+ },
+ {
+  "id": 1702,
+  "enum": "FX_INDEX_EFFECT_JET_FLANGER",
+  "group": "G_FX",
+  "name": "Jet Flanger",
+  "param_num": 7,
+  "params": [
+   {
+    "label": "G_FX_RANGE",
+    "name": "Range",
+    "default": 10.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_FX_DELAY",
+    "name": "Delay",
+    "default": 4.0,
+    "min": 1.0,
+    "max": 50.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_FX_DEPTH",
+    "name": "Depth",
+    "default": 8.7,
+    "min": 0.1,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Strymon Mobius"
+ },
+ {
+  "id": 1703,
+  "enum": "FX_INDEX_NIGTY_PHASER",
+  "group": "G_FX",
+  "name": "Nigty Phaser",
+  "param_num": 5,
+  "params": [
+   {
+    "label": "G_FX_SPEED",
+    "name": "Speed",
+    "default": 3.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_FX_DEPTH",
+    "name": "Depth",
+    "default": 9.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "MXR\u00ae Phase 90"
+ },
+ {
+  "id": 1704,
+  "enum": "FX_INDEX_STONE_PHASER",
+  "group": "G_FX",
+  "name": "Stone Phaser",
+  "param_num": 5,
+  "params": [
+   {
+    "label": "G_FX_SPEED",
+    "name": "Speed",
+    "default": 1.7,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_FX_DEPTH",
+    "name": "Depth",
+    "default": 6.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Electro-Harmonix Small Stone"
+ },
+ {
+  "id": 1705,
+  "enum": "FX_INDEX_EFFECT_70S_PHASER",
+  "group": "G_FX",
+  "name": "70s Phaser",
+  "param_num": 6,
+  "params": [
+   {
+    "label": "G_FX_DEPTH",
+    "name": "Depth",
+    "default": 7.5,
+    "min": 0.1,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_FX_TONE",
+    "name": "Tone",
+    "default": 9.8,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Strymon Mobius"
+ },
+ {
+  "id": 1706,
+  "enum": "FX_INDEX_VIBRATO",
+  "group": "G_FX",
+  "name": "Vibrato",
+  "param_num": 6,
+  "params": [
+   {
+    "label": "G_FX_RATE",
+    "name": "Rate",
+    "default": 3.6,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_FX_DEPTH",
+    "name": "Depth",
+    "default": 5.6,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "BOSS\u00ae VB-2 Vibrato"
+ },
+ {
+  "id": 1707,
+  "enum": "FX_INDEX_TRI_CHORUS",
+  "group": "G_FX",
+  "name": "Tri-Chorus",
+  "param_num": 4,
+  "params": [
+   {
+    "label": "G_FX_CHORUS_MIX",
+    "name": "Chorus Mix",
+    "default": 8.4,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_FX_DEPTH",
+    "name": "Depth",
+    "default": 9.7,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "DyTronics Tri-Stereo Chorus(Rank)"
+ },
+ {
+  "id": 1708,
+  "enum": "FX_INDEX_ENSEMBLE_CHORUS",
+  "group": "G_FX",
+  "name": "Ensemble Chorus",
+  "param_num": 4,
+  "params": [
+   {
+    "label": "G_FX_RATE",
+    "name": "Rate",
+    "default": 2.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_FX_DEPTH",
+    "name": "Depth",
+    "default": 8.6,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_FX_TONE",
+    "name": "Tone",
+    "default": 10.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "BOSS\u00ae CE-1"
+ },
+ {
+  "id": 1709,
+  "enum": "FX_INDEX_EFFECT_ANALOG_CHORUS",
+  "group": "G_FX",
+  "name": "Analog Chorus",
+  "param_num": 5,
+  "params": [
+   {
+    "label": "G_FX_DEPTH",
+    "name": "Depth",
+    "default": 8.5,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_FX_TONE",
+    "name": "Tone",
+    "default": 10.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "\u7ecf\u5178\u6a21\u578b"
+ },
+ {
+  "id": 1710,
+  "enum": "FX_INDEX_WHAMMY",
+  "group": "G_FX",
+  "name": "Whammy",
+  "param_num": 4,
+  "params": [
+   {
+    "label": "G_FX_POSITION",
+    "name": "Position",
+    "default": 5.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_FX_TONE",
+    "name": "Tone",
+    "default": 10.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Whammy"
+ },
+ {
+  "id": 1711,
+  "enum": "FX_INDEX_AC_TREMOLO",
+  "group": "G_FX",
+  "name": "AC Tremolo",
+  "param_num": 5,
+  "params": [
+   {
+    "label": "G_FX_SPEED",
+    "name": "Speed",
+    "default": 2.5,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_FX_DEPTH",
+    "name": "Depth",
+    "default": 7.5,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Vox\u00ae AC-15 Tremolo"
+ },
+ {
+  "id": 1712,
+  "enum": "FX_INDEX_OPTI_TREMOLO",
+  "group": "G_FX",
+  "name": "Opti Tremolo",
+  "param_num": 5,
+  "params": [
+   {
+    "label": "G_FX_SPEED",
+    "name": "Speed",
+    "default": 2.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_FX_DEPTH",
+    "name": "Depth",
+    "default": 6.5,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Fender\u00ae optical tremolo circuit"
+ },
+ {
+  "id": 1713,
+  "enum": "FX_INDEX_ROTARY",
+  "group": "G_FX",
+  "name": "Rotary",
+  "param_num": 6,
+  "params": [
+   {
+    "label": "G_FX_MIC_DISTANCE",
+    "name": "Mic Distance",
+    "default": 3.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_FX_ROTOR_SPEED",
+    "name": "Rotor Speed",
+    "default": 2.5,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_FX_DEPTH",
+    "name": "Depth",
+    "default": 6.7,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Leslie\u00ae 145(\u5b9e\u4f53) - Rotary \u53c2\u8003strymon"
+ },
+ {
+  "id": 1714,
+  "enum": "FX_INDEX_PITCH_SHIFTER",
+  "group": "G_FX",
+  "name": "Pitch Shifter",
+  "param_num": 3,
+  "params": [
+   {
+    "label": "G_FX_PITCH",
+    "name": "Pitch",
+    "default": 12.0,
+    "min": -12.0,
+    "max": 12.0,
+    "step": 1.0
+   },
+   {
+    "label": "G_FX_MIX",
+    "name": "Mix",
+    "default": 5.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Pitch Shifter(\u81ea\u5df1\u6a21\u578b)"
+ },
+ {
+  "id": 1715,
+  "enum": "FX_INDEX_PITCH_SHIFTER_POLY",
+  "group": "G_FX",
+  "name": "Pitch Shifter (Poly)",
+  "param_num": 3,
+  "params": [
+   {
+    "label": "G_FX_PITCH",
+    "name": "Pitch",
+    "default": 12.0,
+    "min": -12.0,
+    "max": 12.0,
+    "step": 1.0
+   },
+   {
+    "label": "G_FX_MIX",
+    "name": "Mix",
+    "default": 5.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Pitch Shifter(\u81ea\u5df1\u6a21\u578b)"
+ },
+ {
+  "id": 1716,
+  "enum": "FX_INDEX_ACOUSTIC_SIM",
+  "group": "G_FX",
+  "name": "Acoustic Sim",
+  "param_num": 4,
+  "params": [
+   {
+    "label": "G_FX_MODE",
+    "name": "Mode",
+    "default": 4.0,
+    "min": 1.0,
+    "max": 6.0,
+    "step": 1.0
+   },
+   {
+    "label": "G_FX_BODY",
+    "name": "Body",
+    "default": 4.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_FX_TOP",
+    "name": "Top",
+    "default": 8.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "boss Acoustic Sim"
+ },
+ {
+  "id": 1717,
+  "enum": "FX_INDEX_SLOW_GEAR",
+  "group": "G_FX",
+  "name": "Slow Gear",
+  "param_num": 2,
+  "params": [
+   {
+    "label": "G_FX_ATTACK",
+    "name": "Attack",
+    "default": 5.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "boss Slow gear"
+ },
+ {
+  "id": 1718,
+  "enum": "FX_INDEX_OCTAVE",
+  "group": "G_FX",
+  "name": "Octave",
+  "param_num": 4,
+  "params": [
+   {
+    "label": "G_FX_SUB",
+    "name": "Sub",
+    "default": 8.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_FX_UP",
+    "name": "Up",
+    "default": 8.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_FX_DRY",
+    "name": "Dry",
+    "default": 8.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "EH Octave"
+ },
+ {
+  "id": 1800,
+  "enum": "FX_INDEX_DIGITAL_DELAY",
+  "group": "G_DELAY",
+  "name": "Digital Delay",
+  "param_num": 6,
+  "params": [
+   {
+    "label": "G_DELAY_FEEDBACK",
+    "name": "Feedback",
+    "default": 2.5,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_DELAY_MIX",
+    "name": "Mix",
+    "default": 2.7,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Digital Delay"
+ },
+ {
+  "id": 1801,
+  "enum": "FX_INDEX_ANALOG_DELAY",
+  "group": "G_DELAY",
+  "name": "Analog Delay",
+  "param_num": 6,
+  "params": [
+   {
+    "label": "G_DELAY_FEEDBACK",
+    "name": "Feedback",
+    "default": 2.9,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_DELAY_MIX",
+    "name": "Mix",
+    "default": 3.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Analog Delay"
+ },
+ {
+  "id": 1802,
+  "enum": "FX_INDEX_MAN_DELAY",
+  "group": "G_DELAY",
+  "name": "Man Delay",
+  "param_num": 9,
+  "params": [
+   {
+    "label": "G_DELAY_DEEDBACK",
+    "name": "Feedback",
+    "default": 2.7,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_DELAY_MOD_DEPTH",
+    "name": "Mod Depth",
+    "default": 6.8,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_DELAY_BLEND",
+    "name": "Blend",
+    "default": 8.4,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_DELAY_MIX",
+    "name": "Mix",
+    "default": 3.1,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Man Delay"
+ },
+ {
+  "id": 1803,
+  "enum": "FX_INDEX_DM_DELAY",
+  "group": "G_DELAY",
+  "name": "DM Delay",
+  "param_num": 6,
+  "params": [
+   {
+    "label": "G_DELAY_REPEAT_RATE",
+    "name": "Repeat Rate",
+    "default": 1.6,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_DELAY_ECHO",
+    "name": "Echo",
+    "default": 3.9,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_DELAY_INTENSITY",
+    "name": "Intensity",
+    "default": 5.4,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "DM Delay"
+ },
+ {
+  "id": 1804,
+  "enum": "FX_INDEX_REVERSE_DELAY",
+  "group": "G_DELAY",
+  "name": "Reverse Delay",
+  "param_num": 6,
+  "params": [
+   {
+    "label": "G_DELAY_FEEDBACK",
+    "name": "Feedback",
+    "default": 2.5,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_DELAY_MIX",
+    "name": "Mix",
+    "default": 2.7,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Reverse Delay"
+ },
+ {
+  "id": 1805,
+  "enum": "FX_INDEX_PINGPONG_DELAY",
+  "group": "G_DELAY",
+  "name": "PingPong Delay",
+  "param_num": 6,
+  "params": [
+   {
+    "label": "G_DELAY_FEEDBACK",
+    "name": "Feedback",
+    "default": 2.5,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_DELAY_MIX",
+    "name": "Mix",
+    "default": 2.7,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "PingPong Delay"
+ },
+ {
+  "id": 1806,
+  "enum": "FX_INDEX_DYNAMIC_DELAY",
+  "group": "G_DELAY",
+  "name": "Dynamic Delay",
+  "param_num": 7,
+  "params": [
+   {
+    "label": "G_DELAY_FEEDBACK",
+    "name": "Feedback",
+    "default": 2.5,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_DELAY_MIX",
+    "name": "Mix",
+    "default": 2.7,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_DELAY_DYNAMIC",
+    "name": "Dynamic",
+    "default": 5.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "PingPong Delay"
+ },
+ {
+  "id": 1900,
+  "enum": "FX_INDEX_ROOM",
+  "group": "G_REVERB",
+  "name": "Room",
+  "param_num": 4,
+  "params": [
+   {
+    "label": "G_REVERB_TIME",
+    "name": "Time",
+    "default": 4.6,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_REVERB_TONE",
+    "name": "Tone",
+    "default": 7.8,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_REVERB_MIX",
+    "name": "Mix",
+    "default": 3.5,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Room Reverb"
+ },
+ {
+  "id": 1901,
+  "enum": "FX_INDEX_HALL",
+  "group": "G_REVERB",
+  "name": "Hall",
+  "param_num": 4,
+  "params": [
+   {
+    "label": "G_REVERB_TIME",
+    "name": "Time",
+    "default": 3.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_REVERB_TONE",
+    "name": "Tone",
+    "default": 7.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_REVERB_MIX",
+    "name": "Mix",
+    "default": 2.2,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Hall Reverb"
+ },
+ {
+  "id": 1902,
+  "enum": "FX_INDEX_PLATE",
+  "group": "G_REVERB",
+  "name": "Plate",
+  "param_num": 4,
+  "params": [
+   {
+    "label": "G_REVERB_TIME",
+    "name": "Time",
+    "default": 5.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_REVERB_TONE",
+    "name": "Tone",
+    "default": 8.6,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_REVERB_MIX",
+    "name": "Mix",
+    "default": 2.9,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Plate Reverb"
+ },
+ {
+  "id": 1903,
+  "enum": "FX_INDEX_MOD_REVERB",
+  "group": "G_REVERB",
+  "name": "Mod Reverb",
+  "param_num": 6,
+  "params": [
+   {
+    "label": "G_REVERB_TIME",
+    "name": "Time",
+    "default": 7.8,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_REVERB_TONE",
+    "name": "Tone",
+    "default": 5.7,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_REVERB_MOD_RATE",
+    "name": "Mod Rate",
+    "default": 3.9,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_REVERB_MOD_DEPTH",
+    "name": "Mod Depth",
+    "default": 4.2,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_REVERB_MIX",
+    "name": "Mix",
+    "default": 2.9,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Modulated Reverb"
+ },
+ {
+  "id": 1904,
+  "enum": "FX_INDEX_CHICKEN_REVERB",
+  "group": "G_REVERB",
+  "name": "Chicken Reverb",
+  "param_num": 4,
+  "params": [
+   {
+    "label": "G_REVERB_DWELL",
+    "name": "Dwell",
+    "default": 6.2,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_REVERB_TONE",
+    "name": "Tone",
+    "default": 7.4,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_REVERB_MIX",
+    "name": "Mix",
+    "default": 2.9,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Chicken Reverb"
+ },
+ {
+  "id": 1905,
+  "enum": "FX_INDEX_CAVE",
+  "group": "G_REVERB",
+  "name": "Cave",
+  "param_num": 4,
+  "params": [
+   {
+    "label": "G_REVERB_TIME",
+    "name": "Time",
+    "default": 5.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_REVERB_TONE",
+    "name": "Tone",
+    "default": 7.0,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   },
+   {
+    "label": "G_REVERB_MIX",
+    "name": "Mix",
+    "default": 2.2,
+    "min": 0.0,
+    "max": 10.0,
+    "step": 0.1
+   }
+  ],
+  "reference": "Cave Reverb"
+ },
+ {
+  "id": 2000,
+  "enum": "FX_INDEX_LEVE",
+  "group": "G_LEVEL",
+  "name": "Level",
+  "param_num": 1,
+  "params": [],
+  "reference": "Level Control"
+ }
+]

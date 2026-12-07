@@ -1,0 +1,9 @@
+# never commit vendor material or build output
+dist/
+work/
+*.zip
+*.exe
+*.7z
+node_modules/
+backup/
+*.log

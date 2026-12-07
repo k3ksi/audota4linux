@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=AME-200 Pro Studio
+Comment=Editor for the Audota AME-200 Pro multi-effects (Linux port)
+Exec=__DIR__/launch-ame-200.sh
+Icon=__DIR__/dist/resources/app.asar.unpacked/resources/icon.png
+Terminal=false
+Categories=AudioVideo;Audio;

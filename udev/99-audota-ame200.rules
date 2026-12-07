@@ -1,0 +1,14 @@
+# Audota AME-200 Pro — permessi di accesso USB HID
+# VID 0483 (STMicroelectronics)
+#   PID 0004 = modalità normale (pedaliera accesa)
+#   PID 5703 = modalità boot/DFU (aggiornamento firmware)
+#
+# Regola consigliata: TAG+="uaccess" dà accesso SOLO all'utente della sessione
+# grafica attiva (systemd-logind), senza rendere il device leggibile da tutti.
+
+KERNEL=="hidraw*", ATTRS{idVendor}=="0483", ATTRS{idProduct}=="0004", MODE="0666", TAG+="uaccess"
+KERNEL=="hidraw*", ATTRS{idVendor}=="0483", ATTRS{idProduct}=="5703", MODE="0666", TAG+="uaccess"
+
+# Il backend libusb di node-hid (fallback) accede al nodo USB: utili anche questi
+SUBSYSTEM=="usb", ATTRS{idVendor}=="0483", ATTRS{idProduct}=="0004", MODE="0666", TAG+="uaccess"
+SUBSYSTEM=="usb", ATTRS{idVendor}=="0483", ATTRS{idProduct}=="5703", MODE="0666", TAG+="uaccess"
