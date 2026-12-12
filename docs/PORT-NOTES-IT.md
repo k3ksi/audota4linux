@@ -102,9 +102,9 @@ ls -l /dev/hidraw*; getfacl /dev/hidrawN | grep andrea
 
 - `productName` risulta `undefined` con il backend hidraw: irrilevante, l'app riconosce il
   device da VID/PID.
-- Test completo (preset, firmware update in modalità boot) non eseguito: la pedaliera non era
-  attaccata durante il porting.
+- Test completo (preset, firmware update in modalità boot) ESEGUITO il 2026-12-12 su pedaliera
+  reale: preset OK e firmware V1.3.2 → V1.3.8 scritto interamente (vedi `firmware-recovery/`).
 - `--no-sandbox`: su Arch `kernel.unprivileged_userns_clone=1`, quindi si può omettere;
   in quel caso serve `sudo chown root:root dist/chrome-sandbox && sudo chmod 4755 dist/chrome-sandbox`.
-- Aggiornamenti firmware: il flusso è 0483:5703 → writing da `AME-200.mr`; da provare,
-  è la parte più delicata.
+- Aggiornamenti firmware: il flusso è 0483:5703 → writing da `AME-200.mr`; TESTATO e funzionante
+  con `firmware-recovery/flash_firmware.py` (libusb/hidapi, non hidraw — vedi il README lì dentro).

@@ -64,12 +64,18 @@ class AmeDevice {
   }
   close() { try { fs.closeSync(this.fd); } catch (e) {} }
 
-  // HID report framing: [0x00, payload_len, up to 63 payload bytes],
-  // packets longer than 63 bytes are split into frames.
+  // HID report framing on hidraw: [report-id 0x00, payload_len, payload].
+  // The 2-byte prefix leaves room for at most 62 payload bytes per 64-byte
+  // report, so longer packets are split into reports of 62 bytes. The device
+  // reassembles by scanning the report stream for AA 55, so the chunk size
+  // only affects how many reports a packet takes.
+  // NOTE: chunking at 63 (copying into offset 2 of a 64-byte buffer) silently
+  // dropped the last byte of every full report, corrupting multi-frame
+  // packets — that is what broke firmware flashing in boot mode.
   writePacket(packet) {
     if (packet.length === 0) return;
-    for (let i = 0; i < packet.length; i += 63) {
-      const frame = packet.subarray(i, i + 63);
+    for (let i = 0; i < packet.length; i += 62) {
+      const frame = packet.subarray(i, i + 62);
       const report = Buffer.alloc(64);
       report[0] = 0x00;
       report[1] = frame.length;

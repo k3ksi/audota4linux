@@ -1,0 +1,13 @@
+# Local working material — never committed (vendor-derived or machine-specific).
+.venv/
+__pycache__/
+*.log
+# extracted from the official app.asar (vendor code)
+main-index.js
+# extracted official app bundle (vendor code)
+asar-tool/
+# third-party reference docs/checkout (see README for the URL)
+fb200-refs/
+audota-downloads.html
+# superseded early JS attempt (kept locally only)
+flash-firmware.js
