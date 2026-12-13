@@ -48,10 +48,13 @@ const PRESETS = {
     NS(5.0, 0, 4.5), RAT(4.5, 6.0, 8.0), AMP(38, 5.5, 5.5, 6.5, 6.0, 5.0, 7.8), CAB(17, 80), ROOM(2.5, 6.0, 1.5)] },
   4: { name: 'Beggin Maneskin', bpm: 134, fx: [
     NS(1.0, -75, 3.0), OCD(3.0, 6.0, 8.0), AMP(55, 4.5, 5.0, 6.5, 6.5, 6.0, 7.8), CAB(16, 60), ROOM(2.5, 6.5, 1.8)] },
-  // v3: modeled on the pedal's factory "6505 Rhythm" contour (gain ~8, low mids, 808 drive 0.5 /
-  // tone 9 as tight boost) on the Rectifier model; very tight gate ("tightly gated and compressed")
+  // v5 = A/B/C variant B chosen by the user (Telecaster): 5150/6505 style like the factory "6505 Rhythm"
+  // (5605 Higain on 5051III G12 412). Tuned for pinch harmonics (gentle NS, 1.6k +2 / 3.2k +1, brighter 808,
+  // presence 6.5) then de-noised without choking them: NS Filter 5 / Gate 3.5, 808 drive 1.0 with level 9.2,
+  // amp gain 9.0, 6.4k -3.5 (hiss band).
   5: { name: 'Bring Me To Life', bpm: 95, fx: [
-    NS(6.5, 0, 5.0), TS808(0.5, 9.0, 8.9), AMP(71, 8.0, 5.5, 3.5, 6.5, 6.0, 8.5), CAB(17, 90), ROOM(1.5, 6.0, 1.0)] },
+    NS(5.0, 0, 3.5), TS808(1.0, 7.0, 9.2), AC(89, 9.0, 5.5, 3.5, 6.0, 6.5, 8.7, 54, 70),
+    EQ7(0, 1.5, -1, 0, 2, 1, -3.5), ROOM(1.5, 5.5, 1.0)] },
   6: { name: 'The Kill Clean', bpm: 91, fx: [
     NS(1.0, -80, 2.0), CS(7.0, 3.5, 8.0), AMP(97, 3.0, 5.0, 5.5, 6.5, 6.0, 7.5), CAB(25),
     DDELAY(495, 3.0, 2.5), HALL(5.0, 6.5, 3.0)] },
