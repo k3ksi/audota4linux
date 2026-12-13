@@ -10,3 +10,9 @@ of the same material are `../docs/PROTOCOL.md`, `../docs/FX.md` and
 Drop it into any agent with a skills mechanism (Hermes:
 `~/.hermes/skills/audota-ame200-usb/SKILL.md`), or just paste it as context
 into a general-purpose assistant before asking it to script the pedal.
+
+`audota-ame200/` is the newer Hermes skill (`~/.hermes/skills/audota-ame200/`):
+firmware V1.3.8 model encoding (amp idx/108, cab idx/75), verified Amp/Cab/A+C
+parameter shapes, Studio app internals (save path, logging, what does and does not
+modify slots) and firmware recovery pointers. Where it disagrees with `SKILL.md`
+above, the newer skill wins.

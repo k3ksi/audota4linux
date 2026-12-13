@@ -23,7 +23,7 @@ RX: first byte of each 64B report = valid payload length; feed stream parser for
 
 ## Preset blob (852B)
 
-name[28] | bpm f32@28 (scale (bpm-40)/220) | effectNum u8@32 | 12 slots × 68B @36. Params stored normalized 0..1 = UI value/10; last float often out-level (0.9524 = 20/21). AMP slot float[0]=amp model idx/99, CAB float[0]=cab idx/72 (e.g. AC30212 = 0.3333, AC30 Drive model = 1.0, AC30 Clean = 0.9898). Local file ext `.ame200pro` = blob, importable by Studio (drag in local preset list).
+name[28] | bpm f32@28 (scale (bpm-40)/220) | effectNum u8@32 | 12 slots × 68B @36. Params stored normalized 0..1 = UI value/10; last float often out-level (0.9524 = 20/21). AMP slot float[0]=amp model idx/99, CAB float[0]=cab idx/72 (legacy ≤ V1.3.2; V1.3.8: idx/108 and idx/75) (e.g. AC30212 = 0.3333, AC30 Drive model = 1.0, AC30 Clean = 0.9898). Local file ext `.ame200pro` = blob, importable by Studio (drag in local preset list).
 
 ## FX ids (FxIndex enum)
 
@@ -33,7 +33,7 @@ name[28] | bpm f32@28 (scale (bpm-40)/220) | effectNum u8@32 | 12 slots × 68B @
 
 Set current (2), delete all existing modules with cmd 6 [0] repeated (deleting index 0 each time, ~200ms), then add chain (4), BPM (37), save (1). Script: ~/.hermes/cache/scratch/ame_write3.js. Full factory backup: ~/.hermes/cache/scratch/ame_presets.json (restore any preset via cmd 59 import if bulk import ever works, or via Studio Restore from backup).
 
-Amp type float = model_idx/99 where idx = manual_ToneSettings_No + 1 (AC30 Clean 98→0.9898, AC30 Drive 99→1.0, JCM2000DSL100W Higain 54→0.5455, 65DeluxeReverbClean 34→0.3434). Cab float = (No-1)/72 (1960A=0.2083, AC30212=0.3333, 65Deluxe112=0.0972). NS/OD/COMP trailing float 0.9 = out; reverb/EQ out 0.9524.
+**LEGACY, firmware ≤ V1.3.2 only — on V1.3.8 use amp = idx/108, cab = idx/75, see `audota-ame200/references/preset-models.md`.** Amp type float = model_idx/99 where idx = manual_ToneSettings_No + 1 (AC30 Clean 98→0.9898, AC30 Drive 99→1.0, JCM2000DSL100W Higain 54→0.5455, 65DeluxeReverbClean 34→0.3434). Cab float = (No-1)/72 (1960A=0.2083, AC30212=0.3333, 65Deluxe112=0.0972). NS/OD/COMP trailing float 0.9 = out; reverb/EQ out 0.9524.
 
 Written presets: slot 40 'Everlong FF' (NS + TS808 boost 0.2/1.0/0.85 + DSL100 Higain + 1960A + Room light, BPM 158 - Grohl Colour-and-the-Shape tone), slot 41 'Beggin Maneskin' (DynaComp + light TS808 + 65 Deluxe Reverb Clean + 112 cab + Chicken spring verb, BPM 120 - garage-jangle), slot 42 Cryogen, slot 43 'Bleed It Out LP' v3 = NS + ProCo RAT (drive .65) + Mesa CaliTripleRecHigain g8/b6/m4/t7/p6/v6.5 + RectoTraditional412 + TS808 off + reverb off, BPM 131 (sources: tonemirror=JCM800 school, tonesmatch=Rectifier+Rat school; went Rectifier after v1/v2 'not close'). Bridge pickup, Drop D, no palm-mute in main riff (high-position octaves over open low D). Files in ~/Desktop/Projects/AUDOTA/*.ame200pro (copies in ~/Desktop/AUDOTA4Linux/presets/).
 
