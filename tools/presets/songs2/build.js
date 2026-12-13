@@ -46,8 +46,13 @@ const PRESETS = {
   // v2: Fender Tone-Master-style driven Fender + RAT push into a Mesa 4x12 (Drop D, humbucker)
   3: { name: 'Everlong Dist', bpm: 158, fx: [
     NS(5.0, 0, 4.5), RAT(4.5, 6.0, 8.0), AMP(38, 5.5, 5.5, 6.5, 6.0, 5.0, 7.8), CAB(17, 80), ROOM(2.5, 6.0, 1.5)] },
+  // v3: user wants it cleaner and more cutting, like the record. Back to v1 (approved "perfetto" before the
+  // Tele retune made it muddy): light OCD into JMC800 Drive at low gain, less bass, more treble/presence,
+  // EQ: -1.5 at 120, -2 at 400 (mud), +2 at 1.6k, +1.5 at 3.2k (bite), -1 at 6.4k; small room.
   4: { name: 'Beggin Maneskin', bpm: 134, fx: [
-    NS(1.0, -75, 3.0), OCD(3.0, 6.0, 8.0), AMP(55, 4.5, 5.0, 6.5, 6.5, 6.0, 7.8), CAB(16, 60), ROOM(2.5, 6.5, 1.8)] },
+    NS(1.5, 0, 4.5), OCD(2.0, 6.5, 8.0), AC(55, 4.0, 4.0, 6.0, 7.0, 6.5, 8.0, 16, 90),
+    EQ7(0, -1.5, -2, 0, 2, 1.5, -1), ROOM(1.5, 6.0, 1.0)] },
+  // (v5.1 tried NS 1.5/5.5: pinch harmonics died -> reverted to the approved NS 5/3.5)
   // v5 = A/B/C variant B chosen by the user (Telecaster): 5150/6505 style like the factory "6505 Rhythm"
   // (5605 Higain on 5051III G12 412). Tuned for pinch harmonics (gentle NS, 1.6k +2 / 3.2k +1, brighter 808,
   // presence 6.5) then de-noised without choking them: NS Filter 5 / Gate 3.5, 808 drive 1.0 with level 9.2,
@@ -58,15 +63,17 @@ const PRESETS = {
   6: { name: 'The Kill Clean', bpm: 91, fx: [
     NS(1.0, -80, 2.0), CS(7.0, 3.5, 8.0), AMP(97, 3.0, 5.0, 5.5, 6.5, 6.0, 7.5), CAB(25),
     DDELAY(495, 3.0, 2.5), HALL(5.0, 6.5, 3.0)] },
-  // v3: Mesa Dual Rectifier (listed for A Beautiful Lie era), mids kept for the big open chorus riff,
-  // tight 808 boost, strong NS, a little delay/hall for the air of the record
+  // v5 = A/B/C variant C chosen by the user (Telecaster). Lesson: factory high-gain presets keep the NS
+  // Filter at ~1.3 (our 5 made it dull, no bite or sustain); the Gate (5.5) is what keeps it silent.
+  // 808 as clean boost into VHX2 Higain (amp of the factory Eddie Higain) on 5051III G12 412.
   7: { name: 'The Kill Dist', bpm: 91, fx: [
-    NS(5.5, 0, 4.5), TS808(0.5, 8.0, 8.9), AMP(71, 7.5, 5.5, 5.0, 6.5, 6.0, 8.5), CAB(17, 80),
-    DDELAY(495, 1.5, 1.0), HALL(4.0, 6.0, 1.5)] },
+    NS(1.5, 0, 5.5), TS808(0.5, 8.5, 8.9), AC(17, 8.8, 5.5, 5.5, 6.5, 6.5, 8.5, 54, 70),
+    EQ7(0, 1.5, -1, 0, 2, 1.5, -2), DDELAY(495, 1.5, 1.0), HALL(4.0, 6.0, 1.5)] },
+  // v11.2: NS back to the approved 5.5/4 (1.5/5.5 sounded less distorted), 808 drive 2 -> 3, level 9.2.
   // v11 = variant B, chosen by the user on a Telecaster: factory "Guns Roses" style, JMC900 Higain gain 9,
   // 808 drive 2 in front, no mid boosts (slight 400/800 cut vs nasal), 3.2k/6.4k cut vs fizz, strong NS.
   8: { name: 'Crazy Train', bpm: 138, fx: [
-    NS(5.5, 0, 4.0), TS808(2.0, 6.0, 8.9), AC(57, 9.0, 5.0, 4.5, 6.0, 5.0, 8.5, 33, 60),
+    NS(5.5, 0, 4.0), TS808(3.0, 6.0, 9.2), AC(57, 9.0, 5.0, 4.5, 6.0, 5.0, 8.5, 33, 60),
     EQ7(0, 0, -1.5, -0.5, 0, -1, -3), ACHORUS(0.5, 2.5, 7.0, 15.0), SPRING(1.5, 5.0, 1.5)] },
   9: { name: "L'amore non mi basta", bpm: 120, fx: [
     NS(1.0, -80, 2.0), CS(6.0, 4.0, 7.5), AMP(33, 3.5, 5.0, 5.0, 6.0, 5.5, 7.6), CAB(8),
