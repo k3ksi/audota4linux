@@ -147,6 +147,16 @@ class AmeDevice {
     b.writeFloatLE(normalizedF32, 4);
     this.writePacket(packPacket(8, [...b]));
   }
+  // Model selection, exactly as Studio does it (change-amp-mode / change-cab-mode).
+  // Writing the same floats via addEffect stores identical bytes, but only these
+  // commands make the firmware register the model (pedal display shows "Bypass" otherwise).
+  changeAmpMode(effectIdx, struct68) { this.writePacket(packPacket(10, [effectIdx, 0, 0, 0, ...struct68])); }
+  changeCabMode(effectIdx, paramIdx, normalizedF32) {
+    const b = Buffer.alloc(8);
+    b.writeUInt8(effectIdx, 0); b.writeUInt8(paramIdx, 1);
+    b.writeFloatLE(normalizedF32, 4);
+    this.writePacket(packPacket(11, [...b]));
+  }
   setBpm(bpm) {
     const b = Buffer.alloc(4);
     b.writeFloatLE((bpm - 40) / 220, 0);
@@ -225,6 +235,14 @@ function writePreset(dev, slot, preset, log = console.error) {
   preset.effects.forEach((e, i) => {
     dev.addEffect(buildEffectStruct(e)); sleep(250);
     log(`slot ${slot}: added effect ${i} (id ${e.id})`);
+  });
+  // Register amp/cab models with the firmware the way Studio does (cmd 10 / cmd 11).
+  preset.effects.forEach((e, i) => {
+    const s = buildEffectStruct(e);
+    const f = k => s.readFloatLE(8 + k * 4);
+    if (e.id === 1500 || e.id === 1501) { dev.changeAmpMode(i, s); sleep(250); }
+    if (e.id === 1500) { dev.changeCabMode(i, 7, f(7)); sleep(250); }
+    if (e.id === 1502) { dev.changeCabMode(i, 0, f(0)); sleep(250); }
   });
   dev.setBpm(preset.bpm); sleep(250);
   dev.savePreset(slot, preset.name); sleep(250);

@@ -80,6 +80,7 @@ Studio on this machine for inspection, and logging gotchas.
 ## Current pedalboard (verified 2026-12-13)
 
 Slots 1–8 (1B–3A) = song presets written via CLI, user-verified: models shown in Studio,
-sound on the pedal, and persistence after an app navigation session. Source blobs:
+sound on the pedal, persistence after an app navigation session, and correct model names on
+the pedal display (needs cmd 10/11 model registration; see studio-app-internals.md). Source blobs:
 `~/audota4linux/tools/presets/final/slotN.bin` (rewrite with `writePreset`, from a
 `parseBlob`'d blob). Slot 0 = Deluxe Clean (fixed in-app). Slots 9–11 = Studio-made test1–3.

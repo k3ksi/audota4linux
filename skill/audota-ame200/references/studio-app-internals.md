@@ -62,3 +62,16 @@
   amp floats (old ÷98 basis → ÷108) for Amp/A+C effect ids; 856B = blob + trailing u32LE
   version (1 = new, skips migration), then writes via cmd 59. Whether this path avoids the
   display/zeroing behavior above has not been tested — a lead, not a known fix.
+
+## Pedal display shows "Bypass" for CLI-written Amp/Cab — FIX (VERIFIED 2026-12-13)
+
+- Effects loaded with add-effect (cmd 4) store byte-identical blobs to app-made ones and
+  Studio shows the right model, but the PEDAL'S OWN DISPLAY shows "Bypass" for Amp/Cab/A+C
+  until the model is registered with the dedicated commands Studio uses on model selection:
+  - cmd 10 = change-amp-mode: `[effectIdx, 0, 0, 0, <68-byte effect struct>]` (Amp 1501 and A+C 1500)
+  - cmd 11 = change-cab-mode: `[effectIdx, paramIdx, 0, 0, float32LE]`, paramIdx 0 for Cab 1502,
+    7 for the A+C cab
+  then cmd 1 save. `tools/protocol.js` `writePreset` now does this automatically (after adding
+  effects, before bpm/save). User-verified on the pedal display (1B → VHX2 Higain).
+- Lesson: cmd 129 readback equality is NOT proof the firmware state is right. Check the
+  pedal display too.
